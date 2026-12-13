@@ -1,0 +1,7 @@
+Hunter third-party notices
+
+OpenTriage 0.4.1
+The Chrome extension in `clients/extension` is derived from OpenTriage 0.4.1. Copyright and license terms are preserved in `clients/extension/LICENSE` (MIT).
+
+Vigil SOC — Vigil-SOC/vigil
+The source snapshot in `vendor/vigil-web-upstream/clients-web` is copied from the `clients/web` directory of Vigil-SOC/vigil. Vigil is licensed under Apache License 2.0; a copy of the upstream license is preserved at `vendor/vigil-web-upstream/LICENSE`. The imported frontend snapshot is unmodified and is not yet included in Hunter's production web build. Any files later copied or adapted into the Hunter runtime must retain applicable copyright/license notices and clearly record modifications. Hunter is an independent product and is not affiliated with or endorsed by Vigil-SOC.
